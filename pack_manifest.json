@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-12-07T19:07:43.351Z",
+  "files": {
+    "amateur_stars": {
+      "gzName": "amateur_stars.tsv.gz",
+      "gzBytes": 1291455,
+      "gzSha256": "4ce4d49eff99bbfac7396d2f0b6da5c9887f83d318d0e259b20a6656a0c84a25",
+      "rawBytes": 3438535,
+      "rawSha256": "e9d6049437086519f2b8c76d749b09b9c9966f916df7a42c67a58f465ff56e1b"
+    },
+    "amateur_dso": {
+      "gzName": "amateur_dso.tsv.gz",
+      "gzBytes": 30063,
+      "gzSha256": "f0ce33275f76bff9d3095dbac31b5ff46ff0c450ccaf93111221cea562f885d6",
+      "rawBytes": 87000,
+      "rawSha256": "9150a3198cfcd22c44d66276937323c4a4ffaca1fd1a9261a41df9c23d501faa"
+    }
+  }
+}
