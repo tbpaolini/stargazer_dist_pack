@@ -16,38 +16,38 @@ Only the compressed `.tar.gz` / `.tsv.gz` archives, `pack_manifest.json`, and th
 
 | File | Description | Format / Columns | Compressed Size | Uncompressed Size |
 | :--- | :--- | :--- | ---: | ---: |
-| `stargazer_pack.tar.gz` | Combined POSIX `ustar` bundle (`amateur_stars.tsv`, `amateur_dso.tsv`, `cities.tsv`) | `.tar.gz` | 1,616,532 bytes | 4,314,112 bytes |
+| `stargazer_pack.tar.gz` | Combined POSIX `ustar` bundle (`amateur_stars.tsv`, `amateur_dso.tsv`, `cities.tsv`) | `.tar.gz` | 1,616,701 bytes | 4,316,160 bytes |
 | `amateur_stars.tsv.gz` | 78,409 telescopic stars (`6.0 < mag <= 9.0`) | TSV (`hip`, `hr`, `ra`, `dec`, `mag`, `bv`, `dist`, `spect`, `con`, `bf`, `name`) | 1,291,455 bytes | 3,438,535 bytes |
-| `amateur_dso.tsv.gz` | 1,919 extended NGC/IC/Caldwell deep-sky objects | TSV (`id`, `m`, `name`, `type`, `ra`, `dec`, `mag`, `size`, `con`) | 30,063 bytes | 87,000 bytes |
+| `amateur_dso.tsv.gz` | 1,919 extended NGC/IC/Caldwell deep-sky objects | TSV (`id`, `m`, `name`, `type`, `ra`, `dec`, `mag`, `size`, `con`, `alts`) | 30,241 bytes | 89,027 bytes |
 | `cities.tsv.gz` | 12,496 global cities (pop ≥ 50,000), national capitals & dark-sky reserves | TSV (`name`, `ascii`, `admin1`, `country`, `cc`, `lat`, `lon`, `bortle`, `pop`) | 294,408 bytes | 785,676 bytes |
-| `pack_manifest.json` | Pack version (`1.1.0`), build timestamp, and 4-point integrity metadata | JSON | — | — |
+| `pack_manifest.json` | Pack version (`1.2.0`), build timestamp, and 4-point integrity metadata | JSON | — | — |
 
 ## 4-Point Integrity Verification
 
-Before writing any downloaded catalog to `kin files` (and again whenever cached files are accessed), Stargazer's backend (`backend/pack_manager.js`) enforces strict verification against the **app-bundled manifest**:
+Before writing any downloaded catalog to `kin files` (and again whenever cached files are accessed), Stargazer's backend (`backend/pack_manager.js`) enforces strict verification against the **app-bundled manifest** (or the cached remote `pack_manifest.json` when a custom base URL is explicitly enabled):
 
 1. **Compressed byte size** matches `gzBytes`.
 2. **Compressed SHA-256** matches `gzSha256`.
 3. **Bounded decompression** (`zlib.gunzipSync` with `maxOutputLength = rawBytes + 1`) prevents oversized/malformed archives.
 4. **Uncompressed byte size and SHA-256** match `rawBytes` and `rawSha256` (for `.tar.gz`, both the `.tar` archive and every extracted `.tsv` entry are verified).
 
-### Reference Checksums (`v1.1.0`)
+### Reference Checksums (`v1.2.0`)
 
 - **`stargazer_pack.tar.gz`**
-  - `gzBytes`: `1616532`
-  - `gzSha256`: `f9d59a6838b3dcf71e647b16aa1eb5ae79a12bb41ce7ac23185069e67a690648`
-  - `rawBytes`: `4314112`
-  - `rawSha256`: `e47fa840c2d36c2dca06c7e7978c90301418cf8891bcf294f340db568a2b0542`
+  - `gzBytes`: `1616701`
+  - `gzSha256`: `99dfd99b0e704ce1ce07da6f7c9d5a49cd3b28df6f44e7335573fcc9311502df`
+  - `rawBytes`: `4316160`
+  - `rawSha256`: `f347d1439c446ab3f5335faa05ed90643ef0eab671e7de4df7d88da8596ea22d`
 - **`amateur_stars.tsv.gz`**
   - `gzBytes`: `1291455`
   - `gzSha256`: `4ce4d49eff99bbfac7396d2f0b6da5c9887f83d318d0e259b20a6656a0c84a25`
   - `rawBytes`: `3438535`
   - `rawSha256`: `e9d6049437086519f2b8c76d749b09b9c9966f916df7a42c67a58f465ff56e1b`
 - **`amateur_dso.tsv.gz`**
-  - `gzBytes`: `30063`
-  - `gzSha256`: `f0ce33275f76bff9d3095dbac31b5ff46ff0c450ccaf93111221cea562f885d6`
-  - `rawBytes`: `87000`
-  - `rawSha256`: `9150a3198cfcd22c44d66276937323c4a4ffaca1fd1a9261a41df9c23d501faa`
+  - `gzBytes`: `30241`
+  - `gzSha256`: `c76ce75ec224f2623701667f11b8fc00a6071c22bc44414903dd0059398f5b0f`
+  - `rawBytes`: `89027`
+  - `rawSha256`: `4a48245302bd7ae9293fe3db2505ff5e9b15c2e08e843cb3c3285f7432beb0d9`
 - **`cities.tsv.gz`**
   - `gzBytes`: `294408`
   - `gzSha256`: `45bb9d53a4fe32f3d3e78a4a30b46c2ba197847385d69f3d87dfe4ddd7069502`
