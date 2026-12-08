@@ -1,12 +1,12 @@
 {
-  "version": "1.2.0",
-  "generatedAt": "2026-12-08T17:23:03.743Z",
+  "version": "1.2.1",
+  "generatedAt": "2026-12-08T18:00:22.384Z",
   "bundle": {
     "gzName": "stargazer_pack.tar.gz",
-    "gzBytes": 1616701,
-    "gzSha256": "99dfd99b0e704ce1ce07da6f7c9d5a49cd3b28df6f44e7335573fcc9311502df",
-    "rawBytes": 4316160,
-    "rawSha256": "f347d1439c446ab3f5335faa05ed90643ef0eab671e7de4df7d88da8596ea22d",
+    "gzBytes": 1663010,
+    "gzSha256": "6e03e4f23bd0739fa7e9291a137f92bf865383c6bb86841709f70010b80ffb69",
+    "rawBytes": 4427776,
+    "rawSha256": "0c725e4dd3636e227aee331430b6d26da7303378f9fa7752ffd6da4dec46ecca",
     "entries": [
       "amateur_stars.tsv",
       "amateur_dso.tsv",
@@ -18,11 +18,11 @@
       "name": "amateur_stars.tsv",
       "gzName": "amateur_stars.tsv.gz",
       "targetPath": "packs/amateur_stars.tsv",
-      "gzBytes": 1291455,
-      "gzSha256": "4ce4d49eff99bbfac7396d2f0b6da5c9887f83d318d0e259b20a6656a0c84a25",
-      "rawBytes": 3438535,
-      "rawSha256": "e9d6049437086519f2b8c76d749b09b9c9966f916df7a42c67a58f465ff56e1b",
-      "description": "Amateur telescopic stars (mag 6.0–9.0)"
+      "gzBytes": 1338091,
+      "gzSha256": "4ae123a2e2afa44677510f09b902ad08a76ed5a9010c5bf96b6af6b877914543",
+      "rawBytes": 3549809,
+      "rawSha256": "9996ecde662280238fdc4f66dc5cc373ee41002e889337bf0c184cdadd8bc979",
+      "description": "Amateur & deep naked-eye stars (mag 5.5–9.0)"
     },
     "amateur_dso": {
       "name": "amateur_dso.tsv",
