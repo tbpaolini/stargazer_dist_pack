@@ -16,11 +16,11 @@ Only the compressed `.tar.gz` / `.tsv.gz` archives, `pack_manifest.json`, and th
 
 | File | Description | Format / Columns | Compressed Size | Uncompressed Size |
 | :--- | :--- | :--- | ---: | ---: |
-| `stargazer_pack.tar.gz` | Combined POSIX `ustar` bundle (`amateur_stars.tsv`, `amateur_dso.tsv`, `cities.tsv`) | `.tar.gz` | 1,663,010 bytes | 4,427,776 bytes |
-| `amateur_stars.tsv.gz` | 80,614 amateur & deep naked-eye stars (`5.5 < mag <= 9.0`) | TSV (`hip`, `hr`, `ra`, `dec`, `mag`, `bv`, `dist`, `spect`, `con`, `bf`, `name`) | 1,338,091 bytes | 3,549,809 bytes |
-| `amateur_dso.tsv.gz` | 1,919 extended NGC/IC/Caldwell deep-sky objects | TSV (`id`, `m`, `name`, `type`, `ra`, `dec`, `mag`, `size`, `con`, `alts`) | 30,241 bytes | 89,027 bytes |
+| `stargazer_pack.tar.gz` | Combined POSIX `ustar` bundle (`amateur_stars.tsv`, `amateur_dso.tsv`, `cities.tsv`) | `.tar.gz` | 2,299,383 bytes | 6,157,312 bytes |
+| `amateur_stars.tsv.gz` | 116,760 full HYG v4.1 extended stars (`mag > 5.5`) | TSV (`hip`, `hr`, `ra`, `dec`, `mag`, `bv`, `dist`, `spect`, `con`, `bf`, `name`) | 1,913,700 bytes | 5,087,757 bytes |
+| `amateur_dso.tsv.gz` | 3,952 extended OpenNGC deep-sky objects (`mag <= 13.5`) | TSV (`id`, `m`, `name`, `type`, `ra`, `dec`, `mag`, `size`, `con`, `alts`, `minAx`, `pa`, `hubble`, `surfBr`, `pax`, `z`, `distLy`) | 91,066 bytes | 280,480 bytes |
 | `cities.tsv.gz` | 12,496 global cities (pop ≥ 50,000), national capitals & dark-sky reserves | TSV (`name`, `ascii`, `admin1`, `country`, `cc`, `lat`, `lon`, `bortle`, `pop`) | 294,408 bytes | 785,676 bytes |
-| `pack_manifest.json` | Pack version (`1.2.1`), build timestamp, and 4-point integrity metadata | JSON | — | — |
+| `pack_manifest.json` | Pack version (`1.4.0`), build timestamp, and 4-point integrity metadata | JSON | — | — |
 
 ## 4-Point Integrity Verification
 
@@ -31,23 +31,23 @@ Before writing any downloaded catalog to `kin files` (and again whenever cached 
 3. **Bounded decompression** (`zlib.gunzipSync` with `maxOutputLength = rawBytes + 1`) prevents oversized/malformed archives.
 4. **Uncompressed byte size and SHA-256** match `rawBytes` and `rawSha256` (for `.tar.gz`, both the `.tar` archive and every extracted `.tsv` entry are verified).
 
-### Reference Checksums (`v1.2.1`)
+### Reference Checksums (`v1.4.0`)
 
 - **`stargazer_pack.tar.gz`**
-  - `gzBytes`: `1663010`
-  - `gzSha256`: `6e03e4f23bd0739fa7e9291a137f92bf865383c6bb86841709f70010b80ffb69`
-  - `rawBytes`: `4427776`
-  - `rawSha256`: `0c725e4dd3636e227aee331430b6d26da7303378f9fa7752ffd6da4dec46ecca`
+  - `gzBytes`: `2299383`
+  - `gzSha256`: `d063cd6601b42ef3f8a50c11b9371a3f18e62b62188b002f0bcfeb3200767db8`
+  - `rawBytes`: `6157312`
+  - `rawSha256`: `c4b5157f89293ba3b969b29c59c4dd011beb7ff48cb0636f82ccf7c9eb9a6eb2`
 - **`amateur_stars.tsv.gz`**
-  - `gzBytes`: `1338091`
-  - `gzSha256`: `4ae123a2e2afa44677510f09b902ad08a76ed5a9010c5bf96b6af6b877914543`
-  - `rawBytes`: `3549809`
-  - `rawSha256`: `9996ecde662280238fdc4f66dc5cc373ee41002e889337bf0c184cdadd8bc979`
+  - `gzBytes`: `1913700`
+  - `gzSha256`: `7fdd2149cb1fde0a8edbc5171e5e793ff57849b279204b95d70f2703f2ae7471`
+  - `rawBytes`: `5087757`
+  - `rawSha256`: `8609f77ebe6b2d3d630c561c08bce2f26e923872fd770199864f81641ff1894c`
 - **`amateur_dso.tsv.gz`**
-  - `gzBytes`: `30241`
-  - `gzSha256`: `c76ce75ec224f2623701667f11b8fc00a6071c22bc44414903dd0059398f5b0f`
-  - `rawBytes`: `89027`
-  - `rawSha256`: `4a48245302bd7ae9293fe3db2505ff5e9b15c2e08e843cb3c3285f7432beb0d9`
+  - `gzBytes`: `91066`
+  - `gzSha256`: `873b5c515407dffe6f7249fb99340b7853ebe88e038c3a40c2d1cfab745b344b`
+  - `rawBytes`: `280480`
+  - `rawSha256`: `2b035298a754d3ce5510dc8b59e94545e8ca12aef50460a568e7c8d7f7be47de`
 - **`cities.tsv.gz`**
   - `gzBytes`: `294408`
   - `gzSha256`: `45bb9d53a4fe32f3d3e78a4a30b46c2ba197847385d69f3d87dfe4ddd7069502`
