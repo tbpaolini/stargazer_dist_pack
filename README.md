@@ -16,11 +16,11 @@ Only the compressed `.tar.gz` / `.tsv.gz` archives, `pack_manifest.json`, and th
 
 | File | Description | Format / Columns | Compressed Size | Uncompressed Size |
 | :--- | :--- | :--- | ---: | ---: |
-| `stargazer_pack.tar.gz` | Combined POSIX `ustar` bundle (`amateur_stars.tsv`, `amateur_dso.tsv`, `cities.tsv`, `trivia.tsv`) | `.tar.gz` | 2,383,977 bytes | 6,563,840 bytes |
+| `stargazer_pack.tar.gz` | Combined POSIX `ustar` bundle (`amateur_stars.tsv`, `amateur_dso.tsv`, `cities.tsv`, `trivia.tsv`) | `.tar.gz` | 2,384,362 bytes | 6,564,352 bytes |
 | `amateur_stars.tsv.gz` | 116,760 full HYG v4.1 extended stars (`mag > 5.5`) | TSV (`hip`, `hr`, `ra`, `dec`, `mag`, `bv`, `dist`, `spect`, `con`, `bf`, `name`) | 1,913,700 bytes | 5,087,757 bytes |
 | `amateur_dso.tsv.gz` | 3,952 extended OpenNGC deep-sky objects (`mag <= 13.5`) | TSV (`id`, `m`, `name`, `type`, `ra`, `dec`, `mag`, `size`, `con`, `alts`, `minAx`, `pa`, `hubble`, `surfBr`, `pax`, `z`, `distLy`) | 91,066 bytes | 280,480 bytes |
 | `cities.tsv.gz` | 12,496 global cities (pop ≥ 50,000), national capitals & dark-sky reserves | TSV (`name`, `ascii`, `admin1`, `country`, `cc`, `lat`, `lon`, `bortle`, `pop`, `tz`) | 333,887 bytes | 970,423 bytes |
-| `trivia.tsv.gz` | 1,389 astronomical trivia entries (named stars, Messier/NGC/IC DSOs, 88 constellations & celestial events) | TSV (`key`, `trivia`, `wiki`, `simbad`) | 45,114 bytes | 220,908 bytes |
+| `trivia.tsv.gz` | 1,389 astronomical trivia entries (named stars, Messier/NGC/IC DSOs, 88 constellations & celestial events) | TSV (`key`, `trivia`, `wiki`, `simbad`) | 45,513 bytes | 221,607 bytes |
 | `pack_manifest.json` | Pack version (`1.5.0`), build timestamp, and 4-point integrity metadata | JSON | — | — |
 
 ## 4-Point Integrity Verification
@@ -35,10 +35,10 @@ Before writing any downloaded catalog to `kin files` (and again whenever cached 
 ### Reference Checksums (`v1.5.0`)
 
 - **`stargazer_pack.tar.gz`**
-  - `gzBytes`: `2383977`
-  - `gzSha256`: `074c8dbc3bca709ea9a6433f55ab4660b7133a5f7c585f543cc008b01125e81a`
-  - `rawBytes`: `6563840`
-  - `rawSha256`: `6a84cf522a0f52c0ab91d73f72b383affb5dd1fbbf17ff3301298bb307e68fce`
+  - `gzBytes`: `2384362`
+  - `gzSha256`: `606de4323c3432fd61d6f5128f9fb7f5767491952b5b8e3a1e327d8df39506e6`
+  - `rawBytes`: `6564352`
+  - `rawSha256`: `f57d162d98804fa46f2514727fc0fb38564db0dccc0f8e366de4c6fdbf825003`
 - **`amateur_stars.tsv.gz`**
   - `gzBytes`: `1913700`
   - `gzSha256`: `7fdd2149cb1fde0a8edbc5171e5e793ff57849b279204b95d70f2703f2ae7471`
@@ -55,10 +55,10 @@ Before writing any downloaded catalog to `kin files` (and again whenever cached 
   - `rawBytes`: `970423`
   - `rawSha256`: `1aef10d71b3ef8cc3a89890873d85e09bb26ce3e3dd351db91944b1726a2d199`
 - **`trivia.tsv.gz`**
-  - `gzBytes`: `45114`
-  - `gzSha256`: `0bafd8ad4362e796599a77153852d5e57fd2095a76662a7191f1387fff69272c`
-  - `rawBytes`: `220908`
-  - `rawSha256`: `278d711dab996fd8c5af24b4b645a4e7e3960a7217ef662ea1b5c43799b243aa`
+  - `gzBytes`: `45513`
+  - `gzSha256`: `19d8ef8a7f3a4a7d459499f2f872e5e38e01a3cc475667e1ff322094825059d8`
+  - `rawBytes`: `221607`
+  - `rawSha256`: `20fa702c55b192c69744cc3700280775ae684eccfaa714e2ef146928ba07e5f5`
 
 ## Data Sources & Attribution
 
