@@ -96,3 +96,24 @@ Every downloaded archive is verified against `gzBytes`, `gzSha256`, bounded deco
 - **Deep-Sky Objects**: Compiled from **OpenNGC** (Mattia Verga), [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Global Cities**: Compiled from **GeoNames**, [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/), augmented with curated international dark-sky reserves.
 - **Astronomical Trivia & Localized Extracts**: Compiled from **Wikipedia** (`en`, `pt`, `es`, `fr`, `de`, `it`, `ru`, `ar`; [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/)), IAU constellation/star data, and OpenNGC/HYG notes.
+
+## Language Packs (v1.11.0 — 12 Languages + Bundled English)
+
+Downloaded individually on demand (separate from `stargazer_pack.tar.gz`) with 4-point SHA-256 verification:
+
+| Code | Language | File | Gzipped | Uncompressed | Direction |
+|------|----------|------|---------|--------------|-----------|
+| `pt-BR` | Português (Brasil) | `lang_pt-BR.json.gz` | 137.8 KB | 524.0 KB | `LTR` |
+| `es` | Español | `lang_es.json.gz` | 121.0 KB | 416.7 KB | `LTR` |
+| `fr` | Français | `lang_fr.json.gz` | 88.1 KB | 372.1 KB | `LTR` |
+| `de` | Deutsch | `lang_de.json.gz` | 99.2 KB | 345.2 KB | `LTR` |
+| `it` | Italiano | `lang_it.json.gz` | 93.7 KB | 325.8 KB | `LTR` |
+| `ru` | Русский | `lang_ru.json.gz` | 104.5 KB | 485.6 KB | `LTR` |
+| `zh-Hans` | 简体中文 | `lang_zh-Hans.json.gz` | 120.8 KB | 336.0 KB | `LTR` |
+| `ja` | 日本語 | `lang_ja.json.gz` | 65.5 KB | 238.9 KB | `LTR` |
+| `ko` | 한국어 | `lang_ko.json.gz` | 75.1 KB | 252.4 KB | `LTR` |
+| `id` | Bahasa Indonesia | `lang_id.json.gz` | 55.2 KB | 194.7 KB | `LTR` |
+| `hi` | हिन्दी | `lang_hi.json.gz` | 48.6 KB | 301.5 KB | `LTR` |
+| `ar` | العربية | `lang_ar.json.gz` | 161.2 KB | 628.1 KB | `RTL` |
+
+Total compressed across all 12 language packs: **1170.7 KB (1.14 MB)**.
