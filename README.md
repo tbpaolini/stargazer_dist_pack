@@ -5,7 +5,7 @@ This repository hosts the compressed offline data and localization packs for **S
 - **Individual Catalogs** (`amateur_stars.tsv.gz`, `amateur_dso.tsv.gz`, `cities.tsv.gz`, `trivia.tsv.gz`) — downloaded individually if a single cached file is missing or fails integrity verification.
 - **On-Demand Language Packs** (`lang_<cc>.json.gz`) — kept separate from the catalog bundle so the user's active language downloads first and on demand (English is bundled in the core app).
 
-## Repository Contents (`v1.10.0`)
+## Repository Contents (`v1.13.0`)
 
 | File | Description | Format | Compressed Size | Uncompressed Size |
 | :--- | :--- | :--- | ---: | ---: |
@@ -14,20 +14,25 @@ This repository hosts the compressed offline data and localization packs for **S
 | `amateur_dso.tsv.gz` | 3,952 extended OpenNGC deep-sky objects (`mag <= 13.5`) | TSV | 91,066 bytes | 280,480 bytes |
 | `cities.tsv.gz` | 12,496 global cities (pop ≥ 50,000), national capitals & dark-sky reserves | TSV | 333,887 bytes | 970,423 bytes |
 | `trivia.tsv.gz` | 1,389 expanded pop-science astronomical trivia entries | TSV | 345,121 bytes | 1,347,212 bytes |
-| `lang_pt-BR.json.gz` | Português (Brasil) (`pt-BR`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 141,088 bytes | 536,526 bytes |
-| `lang_es.json.gz` | Español (`es`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 123,948 bytes | 426,727 bytes |
-| `lang_fr.json.gz` | Français (`fr`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 90,165 bytes | 380,989 bytes |
-| `lang_de.json.gz` | Deutsch (`de`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 101,564 bytes | 353,436 bytes |
-| `lang_it.json.gz` | Italiano (`it`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 95,989 bytes | 333,636 bytes |
-| `lang_ru.json.gz` | Русский (`ru`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 106,988 bytes | 497,221 bytes |
-| `lang_ar.json.gz` | العربية (`ar`, RTL) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 165,093 bytes | 643,201 bytes |
-| `pack_manifest.json` | Pack version (`1.10.0`), build timestamp, and 4-point integrity metadata | JSON | — | — |
+| `lang_pt-BR.json.gz` | Português (Brasil) (`pt-BR`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 963 localized trivia entries | `.json.gz` | 220,826 bytes | 792,702 bytes |
+| `lang_es.json.gz` | Español (`es`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 963 localized trivia entries | `.json.gz` | 216,830 bytes | 732,033 bytes |
+| `lang_fr.json.gz` | Français (`fr`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 963 localized trivia entries | `.json.gz` | 162,627 bytes | 619,594 bytes |
+| `lang_de.json.gz` | Deutsch (`de`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 963 localized trivia entries | `.json.gz` | 185,718 bytes | 614,277 bytes |
+| `lang_it.json.gz` | Italiano (`it`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 963 localized trivia entries | `.json.gz` | 188,638 bytes | 631,891 bytes |
+| `lang_ru.json.gz` | Русский (`ru`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 963 localized trivia entries | `.json.gz` | 197,429 bytes | 864,015 bytes |
+| `lang_zh-Hans.json.gz` | 简体中文 (`zh-Hans`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 963 localized trivia entries | `.json.gz` | 202,852 bytes | 554,970 bytes |
+| `lang_ja.json.gz` | 日本語 (`ja`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 963 localized trivia entries | `.json.gz` | 155,729 bytes | 529,313 bytes |
+| `lang_ko.json.gz` | 한국어 (`ko`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 963 localized trivia entries | `.json.gz` | 238,563 bytes | 775,088 bytes |
+| `lang_id.json.gz` | Bahasa Indonesia (`id`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 963 localized trivia entries | `.json.gz` | 254,831 bytes | 862,165 bytes |
+| `lang_hi.json.gz` | हिन्दी (`hi`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 963 localized trivia entries | `.json.gz` | 393,354 bytes | 2,232,508 bytes |
+| `lang_ar.json.gz` | العربية (`ar`, RTL) full UI, 88 constellations, objects, events, Help/Glossary & 963 localized trivia entries | `.json.gz` | 323,752 bytes | 1,269,939 bytes |
+| `pack_manifest.json` | Pack version (`1.13.0`), build timestamp, and 4-point integrity metadata | JSON | — | — |
 
-## 4-Point Integrity Verification (`v1.10.0`)
+## 4-Point Integrity Verification (`v1.13.0`)
 
 Every downloaded archive is verified against `gzBytes`, `gzSha256`, bounded decompression (`maxOutputLength = rawBytes + 1`), and `rawBytes` / `rawSha256`.
 
-### Reference Checksums (`v1.10.0`)
+### Reference Checksums (`v1.13.0`)
 
 - **`stargazer_pack.tar.gz`**
   - `gzBytes`: `2724877`
@@ -55,65 +60,90 @@ Every downloaded archive is verified against `gzBytes`, `gzSha256`, bounded deco
   - `rawBytes`: `1347212`
   - `rawSha256`: `cb06eeb7e761451d8d039860b7ffe2ea26d3b61ede2a0693a020b169e862a99f`
 - **`lang_pt-BR.json.gz`**
-  - `gzBytes`: `141088`
-  - `gzSha256`: `6e82264b956508f99dea66017411509204c52c1094c1fa6affb62b0f1ebcbcaf`
-  - `rawBytes`: `536526`
-  - `rawSha256`: `4c5029f5bb9c073972868e1216c99a96929c45ab2f6924fe9b3558f73e9c5b76`
+  - `gzBytes`: `220826`
+  - `gzSha256`: `23ef04b7ec5cda9aa5f995b6fa0f1548e010cebf98d45a8423e17f9afa4893d5`
+  - `rawBytes`: `792702`
+  - `rawSha256`: `662a887c1e770d47d22a4bff5433b09073584a59cace3bd50cc8b7d93e162efe`
 - **`lang_es.json.gz`**
-  - `gzBytes`: `123948`
-  - `gzSha256`: `6879b1814abf0fc1d8dd132063dcb108bac8e55870744413e372fca2eb9e35c0`
-  - `rawBytes`: `426727`
-  - `rawSha256`: `e71824f2242cbc40b88f2ddde20012cf713ba11d3474b3eb1bf84ff497a4c892`
+  - `gzBytes`: `216830`
+  - `gzSha256`: `dc9c27a6cfa3772f835887754ba8ac4c9ee7fe84d868603eb68ddea5c782293d`
+  - `rawBytes`: `732033`
+  - `rawSha256`: `8b647dd983b2acd216d2c21f53ae9187616ae21b20a2becfcf4fcd342b2c33cd`
 - **`lang_fr.json.gz`**
-  - `gzBytes`: `90165`
-  - `gzSha256`: `ab335ea0aeb914b2df4d6c9eedd5fdadb655fd270ee1d3c712e2d4adc8d6a599`
-  - `rawBytes`: `380989`
-  - `rawSha256`: `25a4655e8ded9d8809b5ba0d93b56c4a56c054f3fb682c3811401132b115d1f8`
+  - `gzBytes`: `162627`
+  - `gzSha256`: `dca5af8377ddd2b3fa04ba26f6fefeb3ed87fe49acbb44ae0a725287c769cab2`
+  - `rawBytes`: `619594`
+  - `rawSha256`: `96fa940125dd7e105eba17166a06a6e26ef247d208c9f0609ee130ff9d16bafd`
 - **`lang_de.json.gz`**
-  - `gzBytes`: `101564`
-  - `gzSha256`: `fce37fa18c29261a21e6e55a6e0281f4d9667c1a121d4a4c5eb2a8facb1a11a3`
-  - `rawBytes`: `353436`
-  - `rawSha256`: `b1e5e862895330abbbc07ef5be0d31b0e3c691b987d39a189f9afcf7fbf5d1f0`
+  - `gzBytes`: `185718`
+  - `gzSha256`: `e0759c34959bcb498cbe66f54388e58225234f56c55c622a8353d0d6c3605b3a`
+  - `rawBytes`: `614277`
+  - `rawSha256`: `c4cf8dfd34047454e05dbd356fddf6a78fae29411749243b5ca12acd3d651627`
 - **`lang_it.json.gz`**
-  - `gzBytes`: `95989`
-  - `gzSha256`: `15fd88d4ed3838eafdf58a4fbcf5ee67f5a7d719b6389bd6a70a33e98e13f25b`
-  - `rawBytes`: `333636`
-  - `rawSha256`: `8f93d68bbd0e880397d5a3cde9c5281120b89a72abc5ffd21ad3454172a89b66`
+  - `gzBytes`: `188638`
+  - `gzSha256`: `547be0859db6703ffc4c7318429d2c0b0c539bc6be7046adb5e99c63f0969796`
+  - `rawBytes`: `631891`
+  - `rawSha256`: `7647fee3c87b906d43b6ac5ad13f4343c604bdf3dbd7d3406ee3eae80647f73a`
 - **`lang_ru.json.gz`**
-  - `gzBytes`: `106988`
-  - `gzSha256`: `5801af356799c026a715bc8dc73d0c9e119cd870231875e4c3baf4ed250dd560`
-  - `rawBytes`: `497221`
-  - `rawSha256`: `5e41582055774a5167bacf4207b9bbe76e9a30af339e98db6779d513ff463189`
+  - `gzBytes`: `197429`
+  - `gzSha256`: `633281727834c94bd24cf74054ecd99c89dc9b61b2ceabfa1da588242c4740ab`
+  - `rawBytes`: `864015`
+  - `rawSha256`: `3f7492096d9b26e31163e756153ab5f62c0fa2a25cb685ba6a398763c34d7a43`
+- **`lang_zh-Hans.json.gz`**
+  - `gzBytes`: `202852`
+  - `gzSha256`: `c1b379c26e62091ad60d7ad17fa2badf69f163ac81082034bf06bfb93589f0a6`
+  - `rawBytes`: `554970`
+  - `rawSha256`: `18171b5b66c175b6c01a5a28fda08b4166a06bf307a0775dd6d551ca99d797ca`
+- **`lang_ja.json.gz`**
+  - `gzBytes`: `155729`
+  - `gzSha256`: `8ecfc76dc5496a1fac889eca8615b4d320710fee9605db4c249c989ef7fc5dfe`
+  - `rawBytes`: `529313`
+  - `rawSha256`: `bec94ef0203160a476db6c9e65838ad3a7ed1fd08d6b6f7a454aa6f8deda788f`
+- **`lang_ko.json.gz`**
+  - `gzBytes`: `238563`
+  - `gzSha256`: `7f0f9c5c5108acc5f56e058740ee2f5da49f40b651b678ee0e384d7d92de691c`
+  - `rawBytes`: `775088`
+  - `rawSha256`: `8a8a9e573b5f14cf463426314c69d55f8f92fe91c7c6bb042773d160f893bd12`
+- **`lang_id.json.gz`**
+  - `gzBytes`: `254831`
+  - `gzSha256`: `2cc57298d20d7fd44f69db7bad1f67c5941537527c83f49663a0e8b9e6e26fe0`
+  - `rawBytes`: `862165`
+  - `rawSha256`: `ca0bf38ed0b589ac1d16a8e3a5a07049f6cd13152d883f3da48a57b6a6327eb2`
+- **`lang_hi.json.gz`**
+  - `gzBytes`: `393354`
+  - `gzSha256`: `fa9cedafa8c8079a03d0b3069ea050d192477c394148c2b11d88d5c0dc94303a`
+  - `rawBytes`: `2232508`
+  - `rawSha256`: `f7c42f733520dfd634b831542912ca0addceac65c38397b4127d84ada4bb60f7`
 - **`lang_ar.json.gz`**
-  - `gzBytes`: `165093`
-  - `gzSha256`: `4672211037321973d23c947b0a44447bbe7a42a3827d3d395d2dd03d27df5153`
-  - `rawBytes`: `643201`
-  - `rawSha256`: `24812ac6b3444e64170fafc4879ff2eadc4707033da132bad9cb0a8a931a99b3`
+  - `gzBytes`: `323752`
+  - `gzSha256`: `ef4c4f26a8eabd7ed19ee426817b4a81aee0a59351d35461c271fd90d8fec641`
+  - `rawBytes`: `1269939`
+  - `rawSha256`: `f0c11505477ef1cc153efc7c6229e277c54769c21fdb5c8e68b77595c88da5af`
 
 ## Data Sources & Attribution
 
 - **Star Catalog**: Compiled from **HYG Database v4.1** (Astronexus — Hipparcos, Yale Bright Star Catalog, and Gliese), [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Deep-Sky Objects**: Compiled from **OpenNGC** (Mattia Verga), [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Global Cities**: Compiled from **GeoNames**, [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/), augmented with curated international dark-sky reserves.
-- **Astronomical Trivia & Localized Extracts**: Compiled from **Wikipedia** (`en`, `pt`, `es`, `fr`, `de`, `it`, `ru`, `ar`; [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/)), IAU constellation/star data, and OpenNGC/HYG notes.
+- **Astronomical Trivia & Localized Extracts**: Compiled from **Wikipedia** (`en`, `pt-BR`, `es`, `fr`, `de`, `it`, `ru`, `zh-Hans`, `ja`, `ko`, `id`, `hi`, `ar`; [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/)), IAU constellation/star data, and OpenNGC/HYG notes.
 
-## Language Packs (v1.11.0 — 12 Languages + Bundled English)
+## Language Packs (v1.13.0 — 12 Languages + Bundled English)
 
 Downloaded individually on demand (separate from `stargazer_pack.tar.gz`) with 4-point SHA-256 verification:
 
 | Code | Language | File | Gzipped | Uncompressed | Direction |
 |------|----------|------|---------|--------------|-----------|
-| `pt-BR` | Português (Brasil) | `lang_pt-BR.json.gz` | 137.8 KB | 524.0 KB | `LTR` |
-| `es` | Español | `lang_es.json.gz` | 121.0 KB | 416.7 KB | `LTR` |
-| `fr` | Français | `lang_fr.json.gz` | 88.1 KB | 372.1 KB | `LTR` |
-| `de` | Deutsch | `lang_de.json.gz` | 99.2 KB | 345.2 KB | `LTR` |
-| `it` | Italiano | `lang_it.json.gz` | 93.7 KB | 325.8 KB | `LTR` |
-| `ru` | Русский | `lang_ru.json.gz` | 104.5 KB | 485.6 KB | `LTR` |
-| `zh-Hans` | 简体中文 | `lang_zh-Hans.json.gz` | 120.8 KB | 336.0 KB | `LTR` |
-| `ja` | 日本語 | `lang_ja.json.gz` | 65.5 KB | 238.9 KB | `LTR` |
-| `ko` | 한국어 | `lang_ko.json.gz` | 75.1 KB | 252.4 KB | `LTR` |
-| `id` | Bahasa Indonesia | `lang_id.json.gz` | 55.2 KB | 194.7 KB | `LTR` |
-| `hi` | हिन्दी | `lang_hi.json.gz` | 48.6 KB | 301.5 KB | `LTR` |
-| `ar` | العربية | `lang_ar.json.gz` | 161.2 KB | 628.1 KB | `RTL` |
+| `pt-BR` | Português (Brasil) | `lang_pt-BR.json.gz` | 215.7 KB | 774.1 KB | `LTR` |
+| `es` | Español | `lang_es.json.gz` | 211.7 KB | 714.9 KB | `LTR` |
+| `fr` | Français | `lang_fr.json.gz` | 158.8 KB | 605.1 KB | `LTR` |
+| `de` | Deutsch | `lang_de.json.gz` | 181.4 KB | 599.9 KB | `LTR` |
+| `it` | Italiano | `lang_it.json.gz` | 184.2 KB | 617.1 KB | `LTR` |
+| `ru` | Русский | `lang_ru.json.gz` | 192.8 KB | 843.8 KB | `LTR` |
+| `zh-Hans` | 简体中文 | `lang_zh-Hans.json.gz` | 198.1 KB | 542.0 KB | `LTR` |
+| `ja` | 日本語 | `lang_ja.json.gz` | 152.1 KB | 516.9 KB | `LTR` |
+| `ko` | 한국어 | `lang_ko.json.gz` | 233.0 KB | 756.9 KB | `LTR` |
+| `id` | Bahasa Indonesia | `lang_id.json.gz` | 248.9 KB | 842.0 KB | `LTR` |
+| `hi` | हिन्दी | `lang_hi.json.gz` | 384.1 KB | 2180.2 KB | `LTR` |
+| `ar` | العربية | `lang_ar.json.gz` | 316.2 KB | 1240.2 KB | `RTL` |
 
-Total compressed across all 12 language packs: **1170.7 KB (1.14 MB)**.
+Total compressed across all 12 language packs: **2676.9 KB (2.61 MB)**.
