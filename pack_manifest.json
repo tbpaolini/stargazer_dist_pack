@@ -1,6 +1,6 @@
 {
   "version": "1.12.0",
-  "generatedAt": "2026-12-25T00:27:21.544Z",
+  "generatedAt": "2026-12-25T00:29:27.276Z",
   "bundle": {
     "gzName": "stargazer_pack.tar.gz",
     "gzBytes": 2724877,
@@ -169,10 +169,10 @@
       "name": "lang_id.json",
       "gzName": "lang_id.json.gz",
       "targetPath": "packs/lang_id.json",
-      "gzBytes": 57847,
-      "gzSha256": "b55bc7f6081c6b7bbc44dc6030959f490cfa0f1e3624192dc6b5982fa0d2a47b",
-      "rawBytes": 204295,
-      "rawSha256": "b6f604f13014f67a82ca2ec8d76c25aa0cdfcea47f99b9ca2c89a982702ef825",
+      "gzBytes": 57995,
+      "gzSha256": "342de60c1aaaeda5d9ea187bc2cf69a06d0e85171140c73b2ee76d0f1f021fc5",
+      "rawBytes": 204716,
+      "rawSha256": "a453f114b4d6be4110c5b772699325f1416c05b2c59d04d5e7f998c8e32de1e5",
       "nativeName": "Bahasa Indonesia",
       "dir": "ltr",
       "wikiLang": "id"
@@ -193,10 +193,10 @@
       "name": "lang_ar.json",
       "gzName": "lang_ar.json.gz",
       "targetPath": "packs/lang_ar.json",
-      "gzBytes": 161803,
-      "gzSha256": "c10f8c711769911701afb03bfa8458090cf204a6a472c8ad2a92ea0fb025fc33",
-      "rawBytes": 635271,
-      "rawSha256": "54556b9ff328bcff9c6e44987fe10b4cc7a33ef6b9701ff141c345774adc1dcf",
+      "gzBytes": 161987,
+      "gzSha256": "8a27efcd8072227a044c7a0b2d8eb62a69eeb6b2e38f1faa8005b873f0cf6b69",
+      "rawBytes": 635908,
+      "rawSha256": "d872887447a06b9369062873be1f741f2be92fd1b7039d44a363675c558bed53",
       "nativeName": "العربية",
       "dir": "rtl",
       "wikiLang": "ar"
