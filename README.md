@@ -1,41 +1,33 @@
 # Stargazer — Downloadable Astronomy, Cities & Language Packs
 
 This repository hosts the compressed offline data and localization packs for **Stargazer**:
-- **Combined Catalog Bundle** (`stargazer_pack.tar.gz`) — downloaded automatically on first boot or when all catalog files are missing, for faster single-request setup.
-- **Individual Catalogs** (`amateur_stars.tsv.gz`, `amateur_dso.tsv.gz`, `cities.tsv.gz`, `trivia.tsv.gz`) — downloaded individually if a single cached file is missing or fails integrity verification on access.
+- **Combined Catalog Bundle** (`stargazer_pack.tar.gz`) — downloaded automatically on first boot or when all catalog files are missing.
+- **Individual Catalogs** (`amateur_stars.tsv.gz`, `amateur_dso.tsv.gz`, `cities.tsv.gz`, `trivia.tsv.gz`) — downloaded individually if a single cached file is missing or fails integrity verification.
 - **On-Demand Language Packs** (`lang_<cc>.json.gz`) — kept separate from the catalog bundle so the user's active language downloads first and on demand (English is bundled in the core app).
 
-## Purpose
+## Repository Contents (`v1.10.0`)
 
-To keep the main Stargazer Kindroid app lightweight and protect Kindroid's App Library review character budget, the core app ships with bright naked-eye stars (`mag <= 5.0` plus constellation vertex stars), core deep-sky objects (Messier + iconic binocular targets), a compact fallback city list, and bundled English UI/help strings.
-
-At runtime, Stargazer fetches these compressed packs from a **pinned commit SHA** on `raw.githubusercontent.com`, validates them against the **bundled manifest** shipped inside the app (`screen/pack_config.js`), and caches the verified files offline in Kindroid storage (`kin files`) or browser IndexedDB (standalone builds).
-
-## Repository Contents
-
-Only the compressed `.tar.gz` / `.tsv.gz` / `.json.gz` archives, `pack_manifest.json`, and this `README.md` are tracked in this repository (raw `.tsv` build artifacts are git-ignored):
-
-| File | Description | Format / Columns | Compressed Size | Uncompressed Size |
+| File | Description | Format | Compressed Size | Uncompressed Size |
 | :--- | :--- | :--- | ---: | ---: |
 | `stargazer_pack.tar.gz` | Combined POSIX `ustar` bundle (`amateur_stars.tsv`, `amateur_dso.tsv`, `cities.tsv`, `trivia.tsv`) | `.tar.gz` | 2,724,877 bytes | 7,750,144 bytes |
-| `amateur_stars.tsv.gz` | 117,896 full HYG v4.1 extended stars (`mag > 5.0`) | TSV (`hip`, `hr`, `ra`, `dec`, `mag`, `bv`, `dist`, `spect`, `con`, `bf`, `name`) | 1,939,316 bytes | 5,147,683 bytes |
-| `amateur_dso.tsv.gz` | 3,952 extended OpenNGC deep-sky objects (`mag <= 13.5`) | TSV (`id`, `m`, `name`, `type`, `ra`, `dec`, `mag`, `size`, `con`, `alts`, `minAx`, `pa`, `hubble`, `surfBr`, `pax`, `z`, `distLy`) | 91,066 bytes | 280,480 bytes |
-| `cities.tsv.gz` | 12,496 global cities (pop ≥ 50,000), national capitals & dark-sky reserves | TSV (`name`, `ascii`, `admin1`, `country`, `cc`, `lat`, `lon`, `bortle`, `pop`, `tz`) | 333,887 bytes | 970,423 bytes |
-| `trivia.tsv.gz` | 1,389 expanded pop-science astronomical trivia entries (named stars, Messier/NGC/IC DSOs, 88 constellations & celestial events) | TSV (`key`, `trivia`, `kin_trivia`, `wiki`, `simbad`) | 345,121 bytes | 1,347,212 bytes |
-| `lang_pt-BR.json.gz` | Brazilian Portuguese (`pt-BR`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 784 trivia entries | `.json.gz` | 140,957 bytes | 536,162 bytes |
-| `lang_ar.json.gz` | Arabic (`ar`, RTL) full UI (6-form plurals), 88 constellations, historic star names, objects, events, Help/Glossary & 580 trivia entries | `.json.gz` | 164,924 bytes | 642,697 bytes |
-| `pack_manifest.json` | Pack version (`1.9.0`), build timestamp, and 4-point integrity metadata | JSON | — | — |
+| `amateur_stars.tsv.gz` | 117,896 full HYG v4.1 extended stars (`mag > 5.0`) | TSV | 1,939,316 bytes | 5,147,683 bytes |
+| `amateur_dso.tsv.gz` | 3,952 extended OpenNGC deep-sky objects (`mag <= 13.5`) | TSV | 91,066 bytes | 280,480 bytes |
+| `cities.tsv.gz` | 12,496 global cities (pop ≥ 50,000), national capitals & dark-sky reserves | TSV | 333,887 bytes | 970,423 bytes |
+| `trivia.tsv.gz` | 1,389 expanded pop-science astronomical trivia entries | TSV | 345,121 bytes | 1,347,212 bytes |
+| `lang_pt-BR.json.gz` | Português (Brasil) (`pt-BR`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 141,088 bytes | 536,526 bytes |
+| `lang_es.json.gz` | Español (`es`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 123,948 bytes | 426,727 bytes |
+| `lang_fr.json.gz` | Français (`fr`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 90,165 bytes | 380,989 bytes |
+| `lang_de.json.gz` | Deutsch (`de`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 101,564 bytes | 353,436 bytes |
+| `lang_it.json.gz` | Italiano (`it`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 95,989 bytes | 333,636 bytes |
+| `lang_ru.json.gz` | Русский (`ru`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 106,988 bytes | 497,221 bytes |
+| `lang_ar.json.gz` | العربية (`ar`, RTL) full UI, 88 constellations, objects, events, Help/Glossary & localized Wikipedia trivia | `.json.gz` | 165,093 bytes | 643,201 bytes |
+| `pack_manifest.json` | Pack version (`1.10.0`), build timestamp, and 4-point integrity metadata | JSON | — | — |
 
-## 4-Point Integrity Verification
+## 4-Point Integrity Verification (`v1.10.0`)
 
-Before writing any downloaded catalog or language pack to `kin files` (and again whenever cached files are accessed), Stargazer's backend (`backend/pack_manager.js`) enforces strict verification against the **app-bundled manifest** (or the cached remote `pack_manifest.json` when a custom base URL is explicitly enabled):
+Every downloaded archive is verified against `gzBytes`, `gzSha256`, bounded decompression (`maxOutputLength = rawBytes + 1`), and `rawBytes` / `rawSha256`.
 
-1. **Compressed byte size** matches `gzBytes`.
-2. **Compressed SHA-256** matches `gzSha256`.
-3. **Bounded decompression** (`zlib.gunzipSync` with `maxOutputLength = rawBytes + 1`) prevents oversized/malformed archives.
-4. **Uncompressed byte size and SHA-256** match `rawBytes` and `rawSha256` (for `.tar.gz`, both the `.tar` archive and every extracted `.tsv` entry are verified).
-
-### Reference Checksums (`v1.9.0`)
+### Reference Checksums (`v1.10.0`)
 
 - **`stargazer_pack.tar.gz`**
   - `gzBytes`: `2724877`
@@ -63,19 +55,65 @@ Before writing any downloaded catalog or language pack to `kin files` (and again
   - `rawBytes`: `1347212`
   - `rawSha256`: `cb06eeb7e761451d8d039860b7ffe2ea26d3b61ede2a0693a020b169e862a99f`
 - **`lang_pt-BR.json.gz`**
-  - `gzBytes`: `140957`
-  - `gzSha256`: `3c474aac9594954bd2693b373b52e258b39ed1e41727cb0a281d8bc8970a3b3d`
-  - `rawBytes`: `536162`
-  - `rawSha256`: `5faebdcef4cb404cc3e0cb203acab6b27e84eba9ba6699771b6f0483a2f80abc`
+  - `gzBytes`: `141088`
+  - `gzSha256`: `6e82264b956508f99dea66017411509204c52c1094c1fa6affb62b0f1ebcbcaf`
+  - `rawBytes`: `536526`
+  - `rawSha256`: `4c5029f5bb9c073972868e1216c99a96929c45ab2f6924fe9b3558f73e9c5b76`
+- **`lang_es.json.gz`**
+  - `gzBytes`: `123948`
+  - `gzSha256`: `6879b1814abf0fc1d8dd132063dcb108bac8e55870744413e372fca2eb9e35c0`
+  - `rawBytes`: `426727`
+  - `rawSha256`: `e71824f2242cbc40b88f2ddde20012cf713ba11d3474b3eb1bf84ff497a4c892`
+- **`lang_fr.json.gz`**
+  - `gzBytes`: `90165`
+  - `gzSha256`: `ab335ea0aeb914b2df4d6c9eedd5fdadb655fd270ee1d3c712e2d4adc8d6a599`
+  - `rawBytes`: `380989`
+  - `rawSha256`: `25a4655e8ded9d8809b5ba0d93b56c4a56c054f3fb682c3811401132b115d1f8`
+- **`lang_de.json.gz`**
+  - `gzBytes`: `101564`
+  - `gzSha256`: `fce37fa18c29261a21e6e55a6e0281f4d9667c1a121d4a4c5eb2a8facb1a11a3`
+  - `rawBytes`: `353436`
+  - `rawSha256`: `b1e5e862895330abbbc07ef5be0d31b0e3c691b987d39a189f9afcf7fbf5d1f0`
+- **`lang_it.json.gz`**
+  - `gzBytes`: `95989`
+  - `gzSha256`: `15fd88d4ed3838eafdf58a4fbcf5ee67f5a7d719b6389bd6a70a33e98e13f25b`
+  - `rawBytes`: `333636`
+  - `rawSha256`: `8f93d68bbd0e880397d5a3cde9c5281120b89a72abc5ffd21ad3454172a89b66`
+- **`lang_ru.json.gz`**
+  - `gzBytes`: `106988`
+  - `gzSha256`: `5801af356799c026a715bc8dc73d0c9e119cd870231875e4c3baf4ed250dd560`
+  - `rawBytes`: `497221`
+  - `rawSha256`: `5e41582055774a5167bacf4207b9bbe76e9a30af339e98db6779d513ff463189`
 - **`lang_ar.json.gz`**
-  - `gzBytes`: `164924`
-  - `gzSha256`: `b536b270e00b75a5ea50a05d0e7c081ab3c78ea175edbdc2f51bf3dd915e4516`
-  - `rawBytes`: `642697`
-  - `rawSha256`: `04e04fbfb53255042e3ffbdc3f5109b3057c1a148a3d779a4d526beb06a92315`
+  - `gzBytes`: `165093`
+  - `gzSha256`: `4672211037321973d23c947b0a44447bbe7a42a3827d3d395d2dd03d27df5153`
+  - `rawBytes`: `643201`
+  - `rawSha256`: `24812ac6b3444e64170fafc4879ff2eadc4707033da132bad9cb0a8a931a99b3`
 
 ## Data Sources & Attribution
 
-- **Star Catalog**: Compiled from **HYG Database v4.1** (Astronexus — Hipparcos, Yale Bright Star Catalog, and Gliese), licensed under [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- **Deep-Sky Objects**: Compiled from **OpenNGC** (Mattia Verga — Messier, NGC, and IC catalogs), licensed under [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- **Global Cities**: Compiled from **GeoNames** (`cities15000`, `admin1CodesASCII`, `countryInfo`), licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/), augmented with curated international dark-sky reserves and observatories.
-- **Astronomical Trivia & Localized Extracts**: Compiled from **Wikipedia** (`en`, `pt`, `ar`; [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/)), IAU constellation/star data, and OpenNGC/HYG astronomical notes.
+- **Star Catalog**: Compiled from **HYG Database v4.1** (Astronexus — Hipparcos, Yale Bright Star Catalog, and Gliese), [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Deep-Sky Objects**: Compiled from **OpenNGC** (Mattia Verga), [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Global Cities**: Compiled from **GeoNames**, [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/), augmented with curated international dark-sky reserves.
+- **Astronomical Trivia & Localized Extracts**: Compiled from **Wikipedia** (`en`, `pt`, `es`, `fr`, `de`, `it`, `ru`, `ar`; [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/)), IAU constellation/star data, and OpenNGC/HYG notes.
+
+## Language Packs (v1.11.0 — 12 Languages + Bundled English)
+
+Downloaded individually on demand (separate from `stargazer_pack.tar.gz`) with 4-point SHA-256 verification:
+
+| Code | Language | File | Gzipped | Uncompressed | Direction |
+|------|----------|------|---------|--------------|-----------|
+| `pt-BR` | Português (Brasil) | `lang_pt-BR.json.gz` | 137.8 KB | 524.0 KB | `LTR` |
+| `es` | Español | `lang_es.json.gz` | 121.0 KB | 416.7 KB | `LTR` |
+| `fr` | Français | `lang_fr.json.gz` | 88.1 KB | 372.1 KB | `LTR` |
+| `de` | Deutsch | `lang_de.json.gz` | 99.2 KB | 345.2 KB | `LTR` |
+| `it` | Italiano | `lang_it.json.gz` | 93.7 KB | 325.8 KB | `LTR` |
+| `ru` | Русский | `lang_ru.json.gz` | 104.5 KB | 485.6 KB | `LTR` |
+| `zh-Hans` | 简体中文 | `lang_zh-Hans.json.gz` | 120.8 KB | 336.0 KB | `LTR` |
+| `ja` | 日本語 | `lang_ja.json.gz` | 65.5 KB | 238.9 KB | `LTR` |
+| `ko` | 한국어 | `lang_ko.json.gz` | 75.1 KB | 252.4 KB | `LTR` |
+| `id` | Bahasa Indonesia | `lang_id.json.gz` | 55.2 KB | 194.7 KB | `LTR` |
+| `hi` | हिन्दी | `lang_hi.json.gz` | 48.6 KB | 301.5 KB | `LTR` |
+| `ar` | العربية | `lang_ar.json.gz` | 161.2 KB | 628.1 KB | `RTL` |
+
+Total compressed across all 12 language packs: **1170.7 KB (1.14 MB)**.
