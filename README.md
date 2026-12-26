@@ -14,18 +14,18 @@ This repository hosts the compressed offline data and localization packs for **S
 | `amateur_dso.tsv.gz` | 3,952 extended OpenNGC deep-sky objects (`mag <= 13.5`) | TSV | 91,066 bytes | 280,480 bytes |
 | `cities.tsv.gz` | 12,496 global cities (pop ≥ 50,000), national capitals & dark-sky reserves | TSV | 333,887 bytes | 970,423 bytes |
 | `trivia.tsv.gz` | 1,677 expanded pop-science astronomical trivia entries | TSV | 352,886 bytes | 1,416,694 bytes |
-| `lang_pt-BR.json.gz` | Português (Brasil) (`pt-BR`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 226,835 bytes | 831,545 bytes |
-| `lang_es.json.gz` | Español (`es`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 222,917 bytes | 768,358 bytes |
-| `lang_fr.json.gz` | Français (`fr`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 169,421 bytes | 656,855 bytes |
-| `lang_de.json.gz` | Deutsch (`de`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 192,055 bytes | 650,778 bytes |
-| `lang_it.json.gz` | Italiano (`it`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 194,629 bytes | 667,252 bytes |
-| `lang_ru.json.gz` | Русский (`ru`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 204,354 bytes | 919,055 bytes |
-| `lang_zh-Hans.json.gz` | 简体中文 (`zh-Hans`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 210,504 bytes | 585,645 bytes |
-| `lang_ja.json.gz` | 日本語 (`ja`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 162,938 bytes | 565,489 bytes |
-| `lang_ko.json.gz` | 한국어 (`ko`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 245,101 bytes | 811,357 bytes |
-| `lang_id.json.gz` | Bahasa Indonesia (`id`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 260,373 bytes | 896,751 bytes |
-| `lang_hi.json.gz` | हिन्दी (`hi`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 400,752 bytes | 2,303,433 bytes |
-| `lang_ar.json.gz` | العربية (`ar`, RTL) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 329,746 bytes | 1,315,435 bytes |
+| `lang_pt-BR.json.gz` | Português (Brasil) (`pt-BR`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 226,870 bytes | 831,686 bytes |
+| `lang_es.json.gz` | Español (`es`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 222,952 bytes | 768,511 bytes |
+| `lang_fr.json.gz` | Français (`fr`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 169,483 bytes | 657,020 bytes |
+| `lang_de.json.gz` | Deutsch (`de`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 192,112 bytes | 650,952 bytes |
+| `lang_it.json.gz` | Italiano (`it`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 194,665 bytes | 667,406 bytes |
+| `lang_ru.json.gz` | Русский (`ru`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 204,413 bytes | 919,273 bytes |
+| `lang_zh-Hans.json.gz` | 简体中文 (`zh-Hans`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 210,538 bytes | 585,791 bytes |
+| `lang_ja.json.gz` | 日本語 (`ja`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 162,992 bytes | 565,665 bytes |
+| `lang_ko.json.gz` | 한국어 (`ko`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 245,146 bytes | 811,538 bytes |
+| `lang_id.json.gz` | Bahasa Indonesia (`id`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 260,421 bytes | 896,897 bytes |
+| `lang_hi.json.gz` | हिन्दी (`hi`, LTR) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 400,802 bytes | 2,303,797 bytes |
+| `lang_ar.json.gz` | العربية (`ar`, RTL) full UI, 88 constellations, objects, events, Help/Glossary & 1062 localized trivia entries | `.json.gz` | 329,792 bytes | 1,315,664 bytes |
 | `pack_manifest.json` | Pack version (`1.14.0`), build timestamp, and 4-point integrity metadata | JSON | — | — |
 
 ## 4-Point Integrity Verification (`v1.14.0`)
@@ -60,65 +60,65 @@ Every downloaded archive is verified against `gzBytes`, `gzSha256`, bounded deco
   - `rawBytes`: `1416694`
   - `rawSha256`: `3c7c5e0a7a26b2b885c9e409f401c060772276ee9759cb5ae9323eeb65897f9e`
 - **`lang_pt-BR.json.gz`**
-  - `gzBytes`: `226835`
-  - `gzSha256`: `60d72f5496e64db435ec18fe254aea09e73929521cd6473a5e4bb939158ba83d`
-  - `rawBytes`: `831545`
-  - `rawSha256`: `3f93cd003ba4724bc00ab7ba6811047c940bbd74467603869cca918283078674`
+  - `gzBytes`: `226870`
+  - `gzSha256`: `d4d810e070031689cd8073efaccab8dd87bd57ee08eed1e541183827ff8324a6`
+  - `rawBytes`: `831686`
+  - `rawSha256`: `a774776e68a06254da4fb4d52403d0690dfeb8245fb0030e83d5c68feed13147`
 - **`lang_es.json.gz`**
-  - `gzBytes`: `222917`
-  - `gzSha256`: `4ead803c67f23c297ea3df72457cb400d65464dbe1238cd4b26ce1e946663939`
-  - `rawBytes`: `768358`
-  - `rawSha256`: `3bdab3a70b9e76b092c7a36ffc9234403fd434aecd9c71bcd626d32357bcb556`
+  - `gzBytes`: `222952`
+  - `gzSha256`: `8caedbf1361765efdb0c9430e21e15f39ff1ed77f83c148e97d5bec7a30500dd`
+  - `rawBytes`: `768511`
+  - `rawSha256`: `d6c71938eed0ae53e9e5b48dc14ec42916e380dd358a1f0355d11e6c038d1f56`
 - **`lang_fr.json.gz`**
-  - `gzBytes`: `169421`
-  - `gzSha256`: `fdc55cf200dc0313ed11f8dd73100e6e156607e90fd4195c34142cf6cddaa39c`
-  - `rawBytes`: `656855`
-  - `rawSha256`: `b249ae5da43455015e8c1b1c710f8741e18aebdda8bb2e996dd0a65b3db3d4b4`
+  - `gzBytes`: `169483`
+  - `gzSha256`: `bc117fe702847ec12d68f50bd406acf311842fe2461f109e67e38f0f810ed00a`
+  - `rawBytes`: `657020`
+  - `rawSha256`: `1640527c12c1368b06894b812e36f88b20ced184cc4da542041d9b196fb8ca5b`
 - **`lang_de.json.gz`**
-  - `gzBytes`: `192055`
-  - `gzSha256`: `4efe0ac01c2ea6feae1b8f480caa7e7b74940a0dd503ae07b5c88ed873846f8f`
-  - `rawBytes`: `650778`
-  - `rawSha256`: `9093f68a4b2f1227e0e2d5dea019d0596d1409b859c7c49a0c2bd19daf2ecece`
+  - `gzBytes`: `192112`
+  - `gzSha256`: `e4f05d2f8f88d32472b75c68bc626da3cb9cd1bceeebe122250bee0d95e8c91c`
+  - `rawBytes`: `650952`
+  - `rawSha256`: `6c8db00863c50fe6a6a715020a3423e90df93ec79234b6830d9fb7fb0c704e6a`
 - **`lang_it.json.gz`**
-  - `gzBytes`: `194629`
-  - `gzSha256`: `2332a79c94e9c7a6cda9ebff77f76ec6078e9f310e68a316369c7f0946e2283f`
-  - `rawBytes`: `667252`
-  - `rawSha256`: `b7d772d8a62bb74705e966da34309f7b12b855666ca5360e6c42a18285ca0537`
+  - `gzBytes`: `194665`
+  - `gzSha256`: `0098e858ec379b234025c9d081f8eb34d82a2a521987c9191f07b5f0ac51f63a`
+  - `rawBytes`: `667406`
+  - `rawSha256`: `e49470ba91d5bb6b0c561fb0c99a90dbd575f4ae9f9978e4edfbfb26e85fb09b`
 - **`lang_ru.json.gz`**
-  - `gzBytes`: `204354`
-  - `gzSha256`: `95f9c5a1b8d25300f2889854561cb80af8e10cc42907f42be4fb32168a59ffab`
-  - `rawBytes`: `919055`
-  - `rawSha256`: `a6a97759009b69476909f1760ca88510fbc0dde6a96025ecdb7a98a0be199338`
+  - `gzBytes`: `204413`
+  - `gzSha256`: `42d219f731b6cafca0e0e577f4f3a426aaba1037e20566dd16a1121c3f0af3ec`
+  - `rawBytes`: `919273`
+  - `rawSha256`: `7e2f91f441659736f9d64ff9ecd45e22acd8463207fdde9dd23d66c2053dbabf`
 - **`lang_zh-Hans.json.gz`**
-  - `gzBytes`: `210504`
-  - `gzSha256`: `bb3d58e0c27bb588a20b37fe2c82c5bba2860adb38f17b94ae965c1219e28b16`
-  - `rawBytes`: `585645`
-  - `rawSha256`: `68e782cc27a4ee3a2b6b5430f84e38c424d3e84826aa3e4e1dbc46af9e85578f`
+  - `gzBytes`: `210538`
+  - `gzSha256`: `1188d931d89cbe4eb1bef43e3b00c39888738a8c44cd2b69ff5eff913c4c9c8a`
+  - `rawBytes`: `585791`
+  - `rawSha256`: `87fa640c05351ed90f48773da5eee324e52e7613e6bc2898c74428a21446f92f`
 - **`lang_ja.json.gz`**
-  - `gzBytes`: `162938`
-  - `gzSha256`: `cb24dd2407174c085a17dd5bf58bad9f59f2ea80483f4904742cdd9da24c6c0f`
-  - `rawBytes`: `565489`
-  - `rawSha256`: `b403321bfa0f01a07d95ed903294ba0d365d6e4f440cb68fe2876d211d2f53d5`
+  - `gzBytes`: `162992`
+  - `gzSha256`: `3912f207e4363aaba1b7c5142c0b21d52f901a54a48d64cb52214df91e32a668`
+  - `rawBytes`: `565665`
+  - `rawSha256`: `a39d3da087a086d7901aadfed49693cae39cc79d05a85e4a966795a88164ff43`
 - **`lang_ko.json.gz`**
-  - `gzBytes`: `245101`
-  - `gzSha256`: `41b7ed51fecbbab302ed89a89fb66cfc75000d25e7a41c3cc08494421c4ae757`
-  - `rawBytes`: `811357`
-  - `rawSha256`: `a65657bbc151587fc2826a7cf7bcfef53b0826c7b92849a2f094d6ca898e90a4`
+  - `gzBytes`: `245146`
+  - `gzSha256`: `02775bdd22d767541d2f4f8c9c1dfba4d74ff17c747dd9570c37fe199f316104`
+  - `rawBytes`: `811538`
+  - `rawSha256`: `aa867b0597a83d34c436f8cc69c9e962fa9cb1c30fe9ef14bd591d664edc6b0a`
 - **`lang_id.json.gz`**
-  - `gzBytes`: `260373`
-  - `gzSha256`: `3b0b3110092054029de4d5b0de0eaa358b483e8c65c78defeb26da8fc91e3b22`
-  - `rawBytes`: `896751`
-  - `rawSha256`: `8c8e9fde1dd5bc1698d52e0d64c0050b28c56e12446a70a849eccd08226cd330`
+  - `gzBytes`: `260421`
+  - `gzSha256`: `d9df639075e58dd656a4190704508590d68f3868c669dd4dceb7f4e3044e4186`
+  - `rawBytes`: `896897`
+  - `rawSha256`: `40656babfac1eb3d68a90cc5c04be7da1fa731b6f5aa89f34ec1f236ba5bf44a`
 - **`lang_hi.json.gz`**
-  - `gzBytes`: `400752`
-  - `gzSha256`: `8bc45479c1c95061379324e0fded89ef1bdd0bbff47e155662da8fbd7a0f0505`
-  - `rawBytes`: `2303433`
-  - `rawSha256`: `3e70da431bf7e2ce13c02530dbd32ad77cff43177206b85b115d3830d6792c94`
+  - `gzBytes`: `400802`
+  - `gzSha256`: `f73afd4b1e4083d4701a5199a758f788665e236bbf2c931d0414bce367d80c46`
+  - `rawBytes`: `2303797`
+  - `rawSha256`: `119ae06b703c8fa857cac3a56299f2dc2f1ef0bf760e099bc4187830bf1a3b7c`
 - **`lang_ar.json.gz`**
-  - `gzBytes`: `329746`
-  - `gzSha256`: `256c902e1b74f88a6166634117f9d37c0e7d0c56efc054cf42e2243e9a960d8d`
-  - `rawBytes`: `1315435`
-  - `rawSha256`: `7ea996623b08fc678a127d26e63d2d04103daa8d9690350e98043f00105bebd8`
+  - `gzBytes`: `329792`
+  - `gzSha256`: `01291775246f51ef3cb073bae72c911f3d1bef9c06af9af66ac194f436691c2b`
+  - `rawBytes`: `1315664`
+  - `rawSha256`: `4378be10ff2f847bb0fecb1f3ca08aa1d7569536a03a13cb5075ec632210ab9a`
 
 ## Data Sources & Attribution
 
